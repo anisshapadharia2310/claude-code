@@ -153,11 +153,10 @@ Pair a characterful display face with a quiet text face, plus a monospace for "n
 - Speak to identity and belonging: "She finally has a brand that feels like her"
 
 ### Product & Scent Copy Formula
-```
-NAME
-Two-word character         → "Delicate and luminous"
-"Smells like" + an image   → "Smells like morning light tangled in courtyard blooms"
-```
+1. **NAME** in caps
+2. A two-word character: "Delicate and luminous"
+3. "Smells like" + an image: "Smells like morning light tangled in courtyard blooms"
+
 For products: what it is → notes → the moment it creates → the feeling.
 Example: "A sheet mist for the end of the day. Notes of lavender and white tea that leave your bed soft and quiet."
 
